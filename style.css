@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #0b2c3d;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px;
+    background: linear-gradient(to right, #0b2c3d, #123d52);
+    color: white;
+}
+
+.hero-image img {
+    width: 280px;
+    border-radius: 10px;
+}
+
+.btn {
+    background: #e63946;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-outline {
+    border: 2px solid white;
+    padding: 12px 18px;
+    color: white;
+}
+
+.grid-services,
+.highlights,
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card, .service-card, .gallery-item {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b2c3d;
+    color: white;
+}
